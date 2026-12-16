@@ -1,0 +1,11 @@
+{
+  // Assets-only Worker: there is no Worker script. Cloudflare serves the files in public/.
+  // Free workers.dev hosting. Do not add routes, a custom domain, or paid bindings here.
+  "name": "tyler-combs-portfolio",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./public",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
